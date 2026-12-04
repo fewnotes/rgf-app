@@ -5,8 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
     <title>Royal Gourmet Foods</title>
-    <script type="module" crossorigin src="./assets/index-D7w8hpwo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CaR0vreq.css">
+    <script>
+      // Apply the theme before the page draws (no light flash): saved choice, else the device setting.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('rgf-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (t === 'dark') document.documentElement.classList.add('dark');
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DOdWXIiH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-w10aBHwx.css">
   </head>
   <body class="bg-slate-50 text-slate-900">
     <div id="root"></div>
